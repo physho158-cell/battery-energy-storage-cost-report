@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Nar,Noto Sans Myanmar,30,&H00F4EFE4,&H000000FF,&HB0101622,&H80080B12,-1,0,0,0,100,100,0,0,1,2.6,1.8,2,54,54,32,1
+Style: Mk,Noto Sans Myanmar,31,&H00FFE6B8,&H000000FF,&HB0101622,&H80080B12,-1,0,0,0,100,100,0,0,1,2.6,1.8,2,54,54,32,1
+Style: Um,Noto Sans Myanmar,31,&H00FFF2D6,&H000000FF,&HB0141210,&H80080B12,-1,0,0,0,100,100,0,0,1,2.6,1.8,2,54,54,32,1
+Style: TitleMM,Noto Sans Myanmar,72,&H00FFE6A8,&H000000FF,&HA0101420,&H00000000,-1,0,0,0,100,100,0,0,1,2.8,2.2,5,40,40,20,1
+Style: TitleEN,DejaVu Sans,22,&H00D8E2EE,&H000000FF,&H80101420,&H00000000,0,1,0,0,100,100,3,0,1,1.0,1.0,5,40,40,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.20,0:00:08.60,Nar,,0,0,0,,{\fad(260,260)}ဒီမြို့မှာ မိုးရွာပြီဆိုရင် လူတွေဟာ ထီးအောက်မှာ ကိုယ့်မျက်နှာကို ဖွက်ထားတတ်ကြတယ်။
+Dialogue: 0,0:00:08.60,0:00:14.65,Nar,,0,0,0,,{\fad(260,260)}ဘာလို့လဲဆိုတော့ မပြောဖြစ်ခဲ့တဲ့ စကားတွေကို ဘယ်သူ့ကိုမှ မမြင်စေချင်လို့ပါ။
+Dialogue: 0,0:00:19.10,0:00:27.40,Mk,,0,0,0,,{\fad(260,260)}ဦးလေး… ဒီခေတ်ကြီးမှာ စကားအစစ်က ထမင်းဝလို့လား။ အလကား ပေးရင်တောင် ဘယ်သူမှ ယူချင်ကြတာ မဟုတ်ဘူး။
+Dialogue: 0,0:00:27.90,0:00:36.25,Um,,0,0,0,,{\fad(260,260)}ထမင်းတော့ မဝဘူးပေါ့ သားရယ်။ ဒါပေမဲ့ မပြောဖြစ်တဲ့ စကားကို ရင်ထဲသိမ်းထားရင် နှလုံးသားက ပိုဆာတတ်တယ်ကွ။
+Dialogue: 0,0:00:36.60,0:00:38.45,Mk,,0,0,0,,{\fad(260,260)}…ဘာစကားမဆိုလား?
+Dialogue: 0,0:00:38.75,0:00:42.45,Um,,0,0,0,,{\fad(260,260)}တစ်ခွန်းပဲ။ စိတ်ထဲက အစစ်အမှန်ဆို ရပြီ။
+Dialogue: 0,0:00:42.80,0:00:47.20,Mk,,0,0,0,,{\fad(260,260)}မေမေ့ကို ဖုန်းပြန်မဆက်မိတဲ့အတွက်… ကျွန်တော် တကယ် အားနာနေတယ်။
+Dialogue: 1,0:00:50.30,0:00:53.90,TitleMM,,0,0,0,,{\pos(640,335)\fad(900,450)}စကားတောင်းစား
+Dialogue: 1,0:00:50.70,0:00:53.90,TitleEN,,0,0,0,,{\pos(640,402)\fad(900,450)}THE WORD BEGGAR
