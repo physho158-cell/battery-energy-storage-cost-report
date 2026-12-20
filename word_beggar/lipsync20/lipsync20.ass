@@ -1,0 +1,19 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Mk,Noto Sans Myanmar,30,&H001C2430,&H000000FF,&H00F2EFE9,&H00000000,-1,0,0,0,100,100,0,0,1,4.2,0.0,2,64,64,22,1
+Style: Um,Noto Sans Myanmar,30,&H0020261E,&H000000FF,&H00F2EFE9,&H00000000,-1,0,0,0,100,100,0,0,1,4.2,0.0,2,64,64,22,1
+Style: Tag,DejaVu Sans,16,&H80404448,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,2,0,1,0.0,0.0,7,28,28,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.60,0:00:04.55,Mk,,0,0,0,,{\fad(150,120)}ဦးလေး… ဒီခေတ်ကြီးမှာ စကားအစစ်က ထမင်းဝလို့လား။
+Dialogue: 0,0:00:04.55,0:00:08.85,Mk,,0,0,0,,{\fad(120,180)}အလကား ပေးရင်တောင် ဘယ်သူမှ ယူချင်ကြတာ မဟုတ်ဘူး။
+Dialogue: 0,0:00:09.40,0:00:12.40,Um,,0,0,0,,{\fad(150,120)}ထမင်းတော့ မဝဘူးပေါ့ သားရယ်။
+Dialogue: 0,0:00:12.40,0:00:17.75,Um,,0,0,0,,{\fad(120,220)}ဒါပေမဲ့ မပြောဖြစ်တဲ့ စကားကို ရင်ထဲသိမ်းထားရင် နှလုံးသားက ပိုဆာတတ်တယ်ကွ။
+Dialogue: 1,0:00:00.00,0:00:20.00,Tag,,0,0,0,,2D LIP-SYNC TEST  •  STUDIO NEUTRAL BG  •  READY FOR BG SWAP
