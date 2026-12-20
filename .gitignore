@@ -1,0 +1,13 @@
+# Virtual environments & caches
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+
+# Temporary animation reference pads
+word_beggar/cel_refs_tmp/

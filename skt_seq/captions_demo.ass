@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Noto Sans Myanmar,54,&H00FFFFFF,&H000000FF,&H00120E0A,&H96000000,1,0,0,0,100,100,0,0,1,5.0,2.2,2,80,80,46,1
+Style: Badge,Noto Sans Myanmar,42,&H005AE0FF,&H000000FF,&H00120E0A,&HAA000000,1,0,0,0,100,100,0,0,3,12,0,8,40,40,34,1
+Style: MoonTag,Noto Sans Myanmar,36,&H004CE8FF,&H000000FF,&H00100C08,&H99000000,1,0,0,0,100,100,0,0,1,4.0,1.8,5,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.15,0:00:04.30,Badge,,0,0,0,,၆-ပုံဆက် Walk Cycle · ၈ FPS Flipbook စမ်းသပ်ချက်
+Dialogue: 2,0:00:04.55,0:00:14.21,Badge,,0,0,0,,စကားတောင်စား · “လနှစ်လ” 2D Animated Film
+Dialogue: 3,0:00:16.06,0:00:23.51,MoonTag,,0,0,0,,{\pos(845,152)\fad(200,200)}① မိုးပေါ်လ
+Dialogue: 3,0:00:17.76,0:00:23.51,MoonTag,,0,0,0,,{\pos(695,882)\fad(200,200)}② ရေအင်တုံထဲက လ
+Dialogue: 1,0:00:04.40,0:00:14.33,Cap,,0,0,0,,{\c&H00FFFFFF\fad(120,120)}အဲဒီနေ့ည ရောက်တော့ စာရေးကြီးက လသာနေတာကို မြင်ပြီး ဉာဏ်ထွက်သွားတယ်။\Nရေအင်တုံထဲမှာ ပေါ်နေတဲ့ လရိပ်ကို လက်ညှိုးထိုးပြပြီး စကားတောင်စားကို ခေါ်ပြောလိုက်တယ်။
+Dialogue: 1,0:00:14.51,0:00:23.48,Cap,,0,0,0,,{\c&H005AE0FF\fad(120,120)}ဟဲ့… မောင်စကားတောင်စား။\Nမိုးပေါ်မှာ လတစ်လ၊ ရေအင်တုံထဲမှာ လတစ်လ… ပေါင်းရင် လနှစ်လ ရှိပြီ။ ကဲ… မင်းအိမ် မင်းပြန်တော့!
+Dialogue: 1,0:00:23.66,0:00:28.67,Cap,,0,0,0,,{\c&H00FFFFFF\fad(120,120)}စကားတောင်စားက မိုးပေါ်ကြည့်လိုက်၊\Nရေထဲကြည့်လိုက်နဲ့ မျက်လုံးပြူးသွားတယ်။
+Dialogue: 1,0:00:28.85,0:00:31.35,Cap,,0,0,0,,{\c&H00B8FF9E\fad(120,120)}ဟုတ်ပါ့… လနှစ်လ ပြည့်သွားပြီပဲ!
+Dialogue: 1,0:00:31.53,0:00:34.24,Cap,,0,0,0,,{\c&H00FFFFFF\fad(120,120)}ပြီးတော့ မျက်နှာငယ်လေးနဲ့ ထပ်တောင်းဆိုသေးတယ်။
+Dialogue: 1,0:00:34.42,0:00:38.31,Cap,,0,0,0,,{\c&H00B8FF9E\fad(120,120)}ဒါပေမဲ့… နောက်ထပ် နှစ်လလောက် ထပ်နေပါရစေဦးလား သခင်?
+Dialogue: 1,0:00:38.49,0:00:41.71,Cap,,0,0,0,,{\c&H00FFFFFF\fad(120,120)}ကတော်ကတော့ လက်အုပ်ချီပြီး အော်ပြောလိုက်တော့တယ်။
+Dialogue: 1,0:00:41.89,0:00:50.13,Cap,,0,0,0,,{\c&H009AA6FF\fad(120,120)}အလို မောင်မင်းကြီးသားရယ်… မောင့်ခြေဖျားကို ဦးသုံးကြိမ်ချပါရဲ့။\Nကြွတော်မူပါတော့ရှင်!
