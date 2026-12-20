@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THANKS TO AI GEEK — 2D Animated Film + Flipbook Walk Cycle Demo</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at top, #182136 0%, #090c14 100%);
+      color: #f6efe4;
+      font-family: system-ui, -apple-system, "Noto Sans Myanmar", sans-serif;
+      min-height: 100vh;
+      padding: 28px 20px 44px;
+    }
+    .wrap { max-width: 1180px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 24px; }
+    .brand {
+      display: inline-block; font-size: clamp(28px, 4.2vw, 44px); font-weight: 900;
+      letter-spacing: 0.04em; color: #ffd75a; text-shadow: 0 4px 20px rgba(255, 196, 40, 0.35); margin-bottom: 6px;
+    }
+    .subtitle { color: #c7d5eb; font-size: 16px; }
+    .card {
+      background: rgba(255, 255, 255, 0.045); border: 1px solid rgba(130, 180, 255, 0.22);
+      border-radius: 18px; padding: 20px; margin-bottom: 22px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+    }
+    .player-shell {
+      position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 12px; overflow: hidden;
+    }
+    video { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 22px; border-radius: 10px; text-decoration: none;
+      font-weight: 700; font-size: 15px; transition: transform .15s ease, opacity .15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+    .btn-primary { background: linear-gradient(135deg, #ffd75a, #f39c12); color: #1a1206; }
+    .btn-secondary { background: rgba(255,255,255,0.1); color: #f6efe4; border: 1px solid rgba(255,255,255,0.2); }
+    .specs {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px; margin-top: 12px;
+    }
+    .spec {
+      background: rgba(0,0,0,0.3); border-radius: 10px; padding: 12px 14px;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .spec-label { font-size: 12px; color: #9db2cf; text-transform: uppercase; letter-spacing: 0.06em; }
+    .spec-val { font-size: 18px; font-weight: 800; color: #fff; margin-top: 4px; }
+    h2 { font-size: 18px; color: #ffd75a; margin: 10px 0 12px; }
+    .qa-img { width: 100%; border-radius: 12px; border: 1px solid rgba(255,255,255,0.14); display: block; }
+    .note { color: #d3dced; font-size: 14px; line-height: 1.65; margin-top: 14px; }
+    code { background: rgba(255,255,255,0.1); padding: 2px 6px; border-radius: 5px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">THANKS TO AI GEEK</div>
+      <div class="subtitle">စကားတောင်စား · “လနှစ်လ” — 6-Frame Flipbook Walk Cycle + Full 2D Animated Film Demo (51.7s)</div>
+    </header>
+
+    <div class="card">
+      <div class="player-shell">
+        <video controls playsinline preload="metadata" poster="./qa.jpg">
+          <source src="./video.mp4" type="video/mp4" />
+          Your browser does not support HTML5 video playback.
+        </video>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="./video.mp4" download="SaGaTaungSa_2DFilm_Flipbook_Demo.mp4">Download 2D Film Demo (18 MB)</a>
+        <a class="btn btn-secondary" href="./full.mp4" download="SaGaTaungSa_Inwa_Comedy_16x9_AI_Geek.mp4">Download Full 5:39 Video (67 MB)</a>
+        <a class="btn btn-secondary" href="./qa.jpg" target="_blank" rel="noopener">Open 6-Frame QA Sheet</a>
+      </div>
+      <div class="specs">
+        <div class="spec"><div class="spec-label">Part 1 (0–4.4s)</div><div class="spec-val">6-Frame Walk · 8 FPS</div></div>
+        <div class="spec"><div class="spec-label">Part 2 (4.4–51.7s)</div><div class="spec-val">10 Full 2D Film Frames</div></div>
+        <div class="spec"><div class="spec-label">Resolution</div><div class="spec-val">1920 × 1080</div></div>
+        <div class="spec"><div class="spec-label">Voices</div><div class="spec-val">3 Burmese Voices</div></div>
+        <div class="spec"><div class="spec-label">Style</div><div class="spec-val">Integrated 2D Cel</div></div>
+        <div class="spec"><div class="spec-label">File Size</div><div class="spec-val">17.7 MB</div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>6-Frame QA Contact Sheet</h2>
+      <img class="qa-img" src="./qa.jpg" alt="6-frame QA contact sheet" />
+      <p class="note">
+        <strong>Two techniques proven side-by-side:</strong> (1) First 4.4s shows a <strong>true 6-frame hand-drawn walk cycle</strong> played rapidly at <strong>8 FPS</strong> over an empty moonlit painted background plate with grounded dirt shadows &amp; cool moonlight rim lighting (stepping feet, swinging arms, vertical bob!). (2) Next 47s cuts seamlessly into <strong>10 cohesive integrated 2D feature-film frames</strong> (<code>kf_01</code>–<code>kf_10</code>) with characters &amp; background painted together — zero sticker edges, zoom-locked golden Two Moons callout rings, 3-voice Burmese dialogue (<code>voice-02</code>, <code>voice-03</code>, <code>voice-04</code>), footsteps/chimes/boing SFX, and bold HarfBuzz Burmese captions.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
